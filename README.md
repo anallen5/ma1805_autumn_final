@@ -1,6 +1,9 @@
 # Links to Project<br>
 - <a href="https://anallen5.github.io/ma1805_autumn_final/">GitHub Repository</a>
 - <a href="https://anallen5.github.io/ma1805_autumn_final/index">Project Link</a>
+<br>
+(Note: Project runs better from VSCode than GitHub; audio seems to function on-and-off on other platforms.)
+
 
 # Project Description
 
