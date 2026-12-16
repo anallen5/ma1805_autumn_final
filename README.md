@@ -10,7 +10,7 @@ This project is an interactive webpage, featuring six images and an audio file a
 
 For the project to function, the user only has to click anywhere on the page, and an array cycles through different images and their corresponding references.
 <br><br>
-When the page is first loaded, the very first image as well as an audio file are set up on the canvas. The audio file plays automatically, though only once, and an entire song is contained. 
+When the page is first loaded, the very first image as well as an audio file are set up on the canvas. An HTML button is dislayed, though only to provide instruction to the user and be visually interesting. The audio file plays automatically, though only once, and an entire song is contained. 
 <br><br>
 This project turned out to be very simple due to time constraints and constant issues with the code. The array only cycles once, and the audio does not play a second time. 
 
@@ -33,7 +33,7 @@ This project is, as previously stated, extremely simple in that it only encompas
 <br><br>
 Without issues, the project would have displayed 6 pieces of artwork, each a different album cover redesigned in pixel art. While displaying each, a song from each album would play, and the audio would stop as a new song began with each mouse click. However, I was unable to find a way to get the audio and images to work together for a long time. The image files would not cycle through until I modified an array to show them, while increasing the variable used in it with each click. 
 <br><br>
-I planned to do the same and use an array to cycle through audio, while stopping each audio before playing the next one with each mouse click. However, I could not figure out how to get it to work without every audio file ceasing to work. In the end, I had to scrap the audio idea and modify the images to fit a slightly different final product. 
+I planned to do the same and use an array to cycle through audio, while stopping each audio before playing the next one with each mouse click. However, I could not figure out how to get it to work without every audio file ceasing to work. In the end, I had to scrap the audio idea and modify the images to fit a slightly different final product. Even now, the audio still doesn't always work properly; sometimes I will reload the page and it will not play, or take an extended amount of time to play, while other times it works as intended.
 <br><br>
 With more time, I would have liked to resolve the main audio issue as well as display the canvas slightly nicer. Being able to loop the images back to the start, as well as adding a functioning pause/play button, would be another addition.
 
