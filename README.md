@@ -46,7 +46,11 @@ With more time, I would have liked to resolve the main audio issue as well as di
 - https://developer.mozilla.org/en-US/docs/Web/JavaScript<br>
 - https://p5js.org/reference/p5.sound/<br>
 - https://pixelartnerds.com/content/history-of-pixel-art <br>
-https://geocities.restorativland.org/<br>
+- https://geocities.restorativland.org/<br>
+- https://thecranewives.bandcamp.com/album/the-fool-in-her-wedding-gown (tworef.jpg)
+- https://thecranewives.com/store (oneref.jpg)
+- https://www.tumblr.com/vicprobably/835770151663190016/weve-got-a-teaser-which-you-can-watch-here-my (threeref.jpg)
+- https://open.spotify.com/album/2meILaBtGNP8D1Y6fKSimx?si=0RZMeMF6TJS_j2uXcVcEAg (audio file: <em>Take Me to War</em> - The Crane Wives)
 
 <br><b>Resources Used</b><br>
 
